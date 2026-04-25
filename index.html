@@ -1,0 +1,336 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blade & Fade | Premium Barber Booking</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@400;500;600;700&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <a href="#" class="logo">
+                <span class="logo-icon">&#9986;</span>
+                <span class="logo-text">BLADE <span class="logo-accent">&</span> FADE</span>
+            </a>
+            <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+                <span class="theme-icon light">&#9788;</span>
+                <span class="theme-icon dark">&#9790;</span>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <div class="hero-content">
+            <h1 class="hero-title">Sharp Cuts.<br><span class="accent">Bold Style.</span></h1>
+            <p class="hero-subtitle">Premium barbershop experience. Book your transformation today.</p>
+            <a href="#booking" class="btn btn-primary">Book Appointment</a>
+        </div>
+        <div class="hero-decoration">
+            <div class="barber-pole">
+                <div class="pole-stripe"></div>
+                <div class="pole-stripe"></div>
+                <div class="pole-stripe"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="services" id="services">
+        <div class="container">
+            <h2 class="section-title">Our Services</h2>
+            <p class="section-subtitle">Choose from our premium grooming services</p>
+            <div class="services-grid">
+                <div class="service-card" data-service="haircut" data-price="5000">
+                    <div class="service-icon">&#128135;</div>
+                    <h3>Precision Haircut</h3>
+                    <p>Classic or modern cuts tailored to your face shape and style.</p>
+                    <span class="service-price">₦50,000</span>
+                </div>
+                <div class="service-card" data-service="beard" data-price="3500">
+                    <div class="service-icon">&#129492;</div>
+                    <h3>Beard Sculpting</h3>
+                    <p>Shape, trim, and condition your beard to perfection.</p>
+                    <span class="service-price">₦30,500</span>
+                </div>
+                <div class="service-card" data-service="shave" data-price="4000">
+                    <div class="service-icon">&#129683;</div>
+                    <h3>Hot Towel Shave</h3>
+                    <p>Traditional straight razor shave with hot towel treatment.</p>
+                    <span class="service-price">₦40,000</span>
+                </div>
+                <div class="service-card" data-service="combo" data-price="12000">
+                    <div class="service-icon">&#11088;</div>
+                    <h3>The Full Package</h3>
+                    <p>Haircut, beard trim, and hot towel shave. The complete experience.</p>
+                    <span class="service-price">₦120,000</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Booking Section -->
+    <section class="booking" id="booking">
+        <div class="container">
+            <h2 class="section-title">Book Your Appointment</h2>
+            <p class="section-subtitle">Follow the steps below to schedule your visit</p>
+
+            <!-- Progress Bar -->
+            <div class="progress-bar">
+                <div class="progress-step active" data-step="1">
+                    <div class="step-number">1</div>
+                    <span class="step-label">Service</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="2">
+                    <div class="step-number">2</div>
+                    <span class="step-label">Barber</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="3">
+                    <div class="step-number">3</div>
+                    <span class="step-label">Date & Time</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="4">
+                    <div class="step-number">4</div>
+                    <span class="step-label">Details</span>
+                </div>
+                <div class="progress-line"></div>
+                <div class="progress-step" data-step="5">
+                    <div class="step-number">5</div>
+                    <span class="step-label">Confirm</span>
+                </div>
+            </div>
+
+            <!-- Booking Form -->
+            <form class="booking-form" id="bookingForm">
+                
+                <!-- Step 1: Service Selection -->
+                <div class="form-step active" data-step="1">
+                    <h3 class="step-title">Select Your Service</h3>
+                    <div class="service-selection">
+                        <label class="service-option">
+                            <input type="radio" name="service" value="haircut" data-price="5000">
+                            <div class="option-card">
+                                <div class="option-icon">&#128135;</div>
+                                <div class="option-info">
+                                    <h4>Precision Haircut</h4>
+                                    <p>45 min</p>
+                                </div>
+                                <span class="option-price">₦50,000</span>
+                            </div>
+                        </label>
+                        <label class="service-option">
+                            <input type="radio" name="service" value="beard" data-price="3500">
+                            <div class="option-card">
+                                <div class="option-icon">&#129492;</div>
+                                <div class="option-info">
+                                    <h4>Beard Sculpting</h4>
+                                    <p>30 min</p>
+                                </div>
+                                <span class="option-price">₦30,500</span>
+                            </div>
+                        </label>
+                        <label class="service-option">
+                            <input type="radio" name="service" value="shave" data-price="4000">
+                            <div class="option-card">
+                                <div class="option-icon">&#129683;</div>
+                                <div class="option-info">
+                                    <h4>Hot Towel Shave</h4>
+                                    <p>35 min</p>
+                                </div>
+                                <span class="option-price">₦40,000</span>
+                            </div>
+                        </label>
+                        <label class="service-option">
+                            <input type="radio" name="service" value="combo" data-price="12000">
+                            <div class="option-card">
+                                <div class="option-icon">&#11088;</div>
+                                <div class="option-info">
+                                    <h4>The Full Package</h4>
+                                    <p>90 min</p>
+                                </div>
+                                <span class="option-price">₦120,000</span>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-primary next-step" disabled>Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 2: Barber Selection -->
+                <div class="form-step" data-step="2">
+                    <h3 class="step-title">Choose Your Barber</h3>
+                    <div class="barber-selection">
+                        <label class="barber-option">
+                            <input type="radio" name="barber" value="marcus">
+                            <div class="option-card barber-card">
+                                <div class="barber-avatar" style="background: linear-gradient(135deg, #c41e3a, #8b0000);">M</div>
+                                <div class="option-info">
+                                    <h4>Marcus Johnson</h4>
+                                    <p>Master Barber • 12 years exp.</p>
+                                    <div class="barber-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.9)</div>
+                                </div>
+                            </div>
+                        </label>
+                        <label class="barber-option">
+                            <input type="radio" name="barber" value="diego">
+                            <div class="option-card barber-card">
+                                <div class="barber-avatar" style="background: linear-gradient(135deg, #2d2d2d, #1a1a1a);">D</div>
+                                <div class="option-info">
+                                    <h4>Diego Rodriguez</h4>
+                                    <p>Style Specialist • 8 years exp.</p>
+                                    <div class="barber-rating">&#9733;&#9733;&#9733;&#9733;&#9733; (4.8)</div>
+                                </div>
+                            </div>
+                        </label>
+                        <label class="barber-option">
+                            <input type="radio" name="barber" value="alex">
+                            <div class="option-card barber-card">
+                                <div class="barber-avatar" style="background: linear-gradient(135deg, #8b0000, #5c0000);">A</div>
+                                <div class="option-info">
+                                    <h4>Alex Chen</h4>
+                                    <p>Fade Expert • 6 years exp.</p>
+                                    <div class="barber-rating">&#9733;&#9733;&#9733;&#9733;&#9734; (4.7)</div>
+                                </div>
+                            </div>
+                        </label>
+                        <label class="barber-option">
+                            <input type="radio" name="barber" value="jordan">
+                            <div class="option-card barber-card">
+                                <div class="barber-avatar" style="background: linear-gradient(135deg, #333, #111);">J</div>
+                                <div class="option-info">
+                                    <h4>Jordan Smith</h4>
+                                    <p>Beard Artist • 5 years exp.</p>
+                                    <div class="barber-rating">&#9733;&#9733;&#9733;&#9733;&#9734; (4.6)</div>
+                                </div>
+                            </div>
+                        </label>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary prev-step">Back</button>
+                        <button type="button" class="btn btn-primary next-step" disabled>Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 3: Date & Time -->
+                <div class="form-step" data-step="3">
+                    <h3 class="step-title">Pick Date & Time</h3>
+                    <div class="datetime-selection">
+                        <div class="calendar-container">
+                            <div class="calendar-header">
+                                <button type="button" class="calendar-nav" id="prevMonth">&#8249;</button>
+                                <span class="calendar-month" id="calendarMonth"></span>
+                                <button type="button" class="calendar-nav" id="nextMonth">&#8250;</button>
+                            </div>
+                            <div class="calendar-grid" id="calendarGrid">
+                                <div class="calendar-day-header">Sun</div>
+                                <div class="calendar-day-header">Mon</div>
+                                <div class="calendar-day-header">Tue</div>
+                                <div class="calendar-day-header">Wed</div>
+                                <div class="calendar-day-header">Thu</div>
+                                <div class="calendar-day-header">Fri</div>
+                                <div class="calendar-day-header">Sat</div>
+                            </div>
+                        </div>
+                        <div class="time-slots" id="timeSlots">
+                            <h4>Available Times</h4>
+                            <p class="time-hint">Select a date first</p>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary prev-step">Back</button>
+                        <button type="button" class="btn btn-primary next-step" disabled>Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 4: Personal Details -->
+                <div class="form-step" data-step="4">
+                    <h3 class="step-title">Your Details</h3>
+                    <div class="details-form">
+                        <div class="form-group">
+                            <label for="firstName">First Name *</label>
+                            <input type="text" id="firstName" name="firstName" required placeholder="John">
+                        </div>
+                        <div class="form-group">
+                            <label for="lastName">Last Name *</label>
+                            <input type="text" id="lastName" name="lastName" required placeholder="Doe">
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email *</label>
+                            <input type="email" id="email" name="email" required placeholder="john@example.com">
+                        </div>
+                        <div class="form-group">
+                            <label for="phone">Phone Number *</label>
+                            <input type="tel" id="phone" name="phone" required placeholder="(555) 123-4567">
+                        </div>
+                        <div class="form-group full-width">
+                            <label for="notes">Special Requests (Optional)</label>
+                            <textarea id="notes" name="notes" rows="3" placeholder="Any specific requests or allergies..."></textarea>
+                        </div>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary prev-step">Back</button>
+                        <button type="button" class="btn btn-primary next-step" disabled>Continue</button>
+                    </div>
+                </div>
+
+                <!-- Step 5: Confirmation -->
+                <div class="form-step" data-step="5">
+                    <h3 class="step-title">Confirm Your Booking</h3>
+                    <div class="booking-summary" id="bookingSummary">
+                        <!-- Populated by JS -->
+                    </div>
+                    <div class="payment-notice">
+                        <p>&#128274; Secure payment powered by <strong>Flutterwave</strong>. Your appointment will be confirmed after successful payment.</p>
+                    </div>
+                    <div class="form-actions">
+                        <button type="button" class="btn btn-secondary prev-step">Back</button>
+                        <button type="button" class="btn btn-primary btn-large" id="payButton">Pay & Book Appointment</button>
+                    </div>
+                </div>
+
+                <!-- Success State -->
+                <div class="form-step success-step" data-step="success">
+                    <div class="success-content">
+                        <div class="success-icon">&#10003;</div>
+                        <h3>Booking Confirmed!</h3>
+                        <p>Your appointment has been scheduled. We've sent a confirmation to your email.</p>
+                        <div class="success-details" id="successDetails"></div>
+                        <button type="button" class="btn btn-primary" id="newBooking">Book Another</button>
+                    </div>
+                </div>
+            </form>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-brand">
+                    <span class="logo-icon">&#9986;</span>
+                    <span class="logo-text">BLADE <span class="logo-accent">&</span> FADE</span>
+                </div>
+                <p class="footer-address">123 Barber Street, Style City, SC 12345</p>
+                <p class="footer-hours">Mon-Sat: 9AM - 8PM | Sun: 10AM - 5PM</p>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Blade & Fade. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Flutterwave Checkout -->
+    <script src="https://checkout.flutterwave.com/v3.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
+
